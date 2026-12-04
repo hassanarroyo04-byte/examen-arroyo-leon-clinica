@@ -1,12 +1,35 @@
-# React + Vite
+# Clínica Odontológica Dra. Arroyo León
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio web de la clínica con React, Vite y Tailwind CSS. Incluye información de servicios, navegación y un asistente interactivo con avatar.
 
-Currently, two official plugins are available:
+## Requisitos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Node.js 20 o posterior
+- npm
 
-## Expanding the ESLint configuration
+## Desarrollo local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Desde esta carpeta (`smilux`), instala dependencias e inicia Vite:
+
+```bash
+npm ci
+npm run dev
+```
+
+También puedes iniciar el proyecto en Windows con `iniciar.bat`. Para habilitar la voz neuronal local del asistente, ese iniciador configura sus dependencias opcionales de Python; sin ellas, el asistente puede usar la voz disponible en el navegador.
+
+## Validar y compilar
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Publicación
+
+Cada push a `main` ejecuta el workflow de GitHub Actions y publica `dist` en GitHub Pages:
+
+https://hassanarroyo04-byte.github.io/examen-arroyo-leon-clinica/
+
+En GitHub Pages el asistente usa la síntesis de voz del navegador como alternativa: el endpoint neuronal `/api/tts` solo está disponible mediante el servidor local de Vite.

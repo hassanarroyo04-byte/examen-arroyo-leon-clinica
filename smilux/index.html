@@ -2,7 +2,7 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dra. Arroyo León | Clínica Odontológica del ITGAM</title>
 
@@ -19,9 +19,9 @@
     <script type="importmap">
       {
         "imports": {
-          "three": "/vendor/three/build/three.module.js",
-          "three/addons/": "/vendor/three/examples/jsm/",
-          "talkinghead": "/modules/talkinghead.mjs"
+          "three": "%BASE_URL%vendor/three/build/three.module.js",
+          "three/addons/": "%BASE_URL%vendor/three/examples/jsm/",
+          "talkinghead": "%BASE_URL%modules/talkinghead.mjs"
         }
       }
     </script>
@@ -30,13 +30,13 @@
     <div id="root"></div>
 
     <!-- Scripts del Bot / Avatar 3D de clinica-dra-janet -->
-    <script src="/js/icons.js"></script>
-    <script src="/js/contenido.js"></script>
-    <script src="/js/config.js"></script>
-    <script src="/js/avatar.js"></script>
-    <script src="/js/avatar-toon.bundle.js"></script>
-    <script src="/js/avatar3d.js"></script>
-    <script src="/js/asistente.js"></script>
+    <script src="%BASE_URL%js/icons.js"></script>
+    <script src="%BASE_URL%js/contenido.js"></script>
+    <script src="%BASE_URL%js/config.js"></script>
+    <script src="%BASE_URL%js/avatar.js"></script>
+    <script src="%BASE_URL%js/avatar-toon.bundle.js"></script>
+    <script src="%BASE_URL%js/avatar3d.js"></script>
+    <script src="%BASE_URL%js/asistente.js"></script>
 
     <script type="module" src="/src/main.jsx"></script>
   </body>

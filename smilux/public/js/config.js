@@ -16,9 +16,9 @@ window.CONFIG_AVATAR = {
     { id: 'piper-claude', nombre: 'Claude (México - Local, sin internet ni límites)' }
   ],
   idioma: 'es-MX',            // Idioma principal: Español (México)
-  modelo: '/avatars/asistente.glb',   // tu personaje en .glb (VRoid). '' = usar el personaje creado con código. Necesita iniciar.bat
+  modelo: 'avatars/asistente.glb',   // tu personaje en .glb (VRoid). '' = usar el personaje creado con código. Necesita iniciar.bat
   estilo: 'animado',          // 'animado' = personaje caricatura (por defecto) · 'realista' = modelo avatars/mpfb.glb (requiere iniciar.bat)
-  avatar: '/avatars/mpfb.glb', // modelo 3D (necesita blendshapes ARKit + visemas)
+  avatar: 'avatars/mpfb.glb', // modelo 3D (necesita blendshapes ARKit + visemas)
   acercar: -1.15,   // acercamiento de la cámara (más negativo = más cerca; antes -0.8)
   cameraX: 0, cameraY: 0.12,     // desplazamiento de la cámara (para centrar la cara)
   calidad: 2,                 // nitidez (1 = normal, 2 = alta; más alto pesa más)

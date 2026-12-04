@@ -123,7 +123,7 @@ except Exception:
 
 
 export default defineConfig({
-  base: '/EXAMEN-DESARROLLO-DE-APPS-INTELIGENTES/',
+  base: '/examen-arroyo-leon-clinica/',
 
   plugins: [react(), tailwindcss(), botTtsPlugin()],
   resolve: {
